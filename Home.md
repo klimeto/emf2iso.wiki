@@ -15,4 +15,12 @@ PHP language was used to implement the semantic mapping and provide automatic Ex
 Above endpoint were used as main inputs into the main scripts:
 * [emf2iso.php](https://github.com/klimeto/emf2iso/blob/master/emf2iso.php)
 * [product2iso.php](https://github.com/klimeto/emf2iso/blob/master/product2iso.php)
+
+The main scripts loops through all available nodes and sends it to main ETL functions implemented as PHP functions that do the job. The semantic mapping is encoded in the following php classes:
+* emfXml2isoXml() for site information encoded in EMF JSON
+* productJson2isoXml() for product information + related information encoded in DEIMS-SDR node JSON
+
+Individual extraction, transformation and load rules are encoded directly in the above mentioned classes.
+
 ## Future plans
+* Develop generic config files encoded in JSON to be used as input data defining rules for ETL process to be implemented in any programming language for DEIMS-SDR content types data product and site.
