@@ -8,5 +8,11 @@ In order to provide harmonized semantic definition and common syntactic encoding
 Documentation available for DEIMS-SDR metadata models https://data.lter-europe.net/deims/documentation on one side and ISO standards and INSPIRE metadata technical guidelines https://inspire.ec.europa.eu/Technical-Guidelines2/Metadata/6541 were used to develop mapping tables used as inputs for implementation. Example of the mapping table can be found here: https://docs.google.com/spreadsheets/d/e/2PACX-1vR2Q0q3TGbixko7wLRjxXkK_4puXku51VHCy0W1nG8O5lrC5zqCcLD26AyLTUMM9qlH3ibVReK-m6Jq/pubhtml?gid=0&single=true
 
 ## Implementation
+PHP language was used to implement the semantic mapping and provide automatic Extract-Transform-Load (ETL) procedure for the content of site and data product content types exposed as:
+* Site harvesting list encoded in XML providing URL addresses to XML encoding for site information based on INSPIRE ENvironmental Monitoring Facility data model: https://data.lter-europe.net/deims/emf/harvest_list
+* Data product nodes list encoded in JSON providing URL addresses to return JSON encoding of individual data product metadata.
 
+Above endpoint were used as main inputs into the main scripts:
+* [emf2iso.php](https://github.com/klimeto/emf2iso/blob/master/emf2iso.php)
+* [product2iso.php](https://github.com/klimeto/emf2iso/blob/master/product2iso.php)
 ## Future plans
