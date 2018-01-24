@@ -10,7 +10,7 @@ Documentation available for DEIMS-SDR metadata models https://data.lter-europe.n
 ## Implementation
 PHP language was used to implement the semantic mapping and provide automatic Extract-Transform-Load (ETL) procedure for the content of site and data product content types exposed as:
 * Site harvesting list encoded in XML providing URL addresses to XML encoding for site information based on INSPIRE ENvironmental Monitoring Facility data model: https://data.lter-europe.net/deims/emf/harvest_list
-* Data product nodes list encoded in JSON providing URL addresses to return JSON encoding of individual data product metadata.
+* Data product nodes list encoded in JSON providing URL addresses to return JSON encoding of individual data product metadata: https://data.lter-europe.net/deims/data_product/harvesting_json 
 
 Above endpoint were used as main inputs into the main scripts:
 * [emf2iso.php](https://github.com/klimeto/emf2iso/blob/master/emf2iso.php)
