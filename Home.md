@@ -5,7 +5,8 @@ DEIMS-SDR is a catalog of information and portal to discover and share digital g
 In order to provide harmonized semantic definition and common syntactic encoding of the descriptive information for easy reuse in an Spatial Data Infrastructure on local, regional, global or project specific level, the ISO Geographic Metadata Language was used as fundamental information model. As first the dataset metadata produced and shared using DEIMS were encoded in ISO GMD by implementing system module allowing exporting each dataset content node in an XML encoding following ISO19139 technical specification. This work was done in previous project and the souce code is available here: https://github.com/klimeto/deims_iso19139_module 
 
 ## Semantic Mapping
-Documentation available for DEIMS-SDR metadata models https://data.lter-europe.net/deims/documentation on one side and ISO standards and INSPIRE metadata technical guidelines https://inspire.ec.europa.eu/Technical-Guidelines2/Metadata/6541 were used to develop mapping tables used as inputs for implementation. 
+Documentation available for DEIMS-SDR metadata models https://data.lter-europe.net/deims/documentation on one side and ISO standards and INSPIRE metadata technical guidelines https://inspire.ec.europa.eu/Technical-Guidelines2/Metadata/6541 were used to develop mapping tables used as inputs for implementation. Example of the mapping table can be found here: https://docs.google.com/spreadsheets/d/e/2PACX-1vR2Q0q3TGbixko7wLRjxXkK_4puXku51VHCy0W1nG8O5lrC5zqCcLD26AyLTUMM9qlH3ibVReK-m6Jq/pubhtml?gid=0&single=true
+
 ## Implementation
 
 ## Future plans
