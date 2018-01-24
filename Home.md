@@ -27,4 +27,6 @@ The main scripts loops through all available nodes and sends it to main ETL func
 Individual extraction, transformation and load rules are encoded directly in the above mentioned classes.
 
 ## Future plans
-* Develop generic config files encoded in JSON to be used as input data defining rules for ETL process to be implemented in any programming language for DEIMS-SDR content types data product and site.
+Further develop config files encoded in JSON to be used as input data defining rules for ETL process to be implemented in any programming language for DEIMS-SDR content types data product and site, etc. based on following files:
+* [config_data_product.json](https://github.com/klimeto/emf2iso/blob/master/config/config_data_product.json)
+* [config_site.json](https://github.com/klimeto/emf2iso/blob/master/config/config_site.json)
