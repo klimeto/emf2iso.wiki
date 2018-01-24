@@ -1,1 +1,1 @@
-The project was developed for Austrian Environment Agency by Klimeto ![klimeto](http://klimeto.com/img/klimeto_logo.png) 
+The project was developed for Austrian Environment Agency by [Klimeto](www.klimeto.com)
