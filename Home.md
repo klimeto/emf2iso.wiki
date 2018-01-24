@@ -16,6 +16,10 @@ Above endpoint were used as main inputs into the main scripts:
 * [emf2iso.php](https://github.com/klimeto/emf2iso/blob/master/emf2iso.php)
 * [product2iso.php](https://github.com/klimeto/emf2iso/blob/master/product2iso.php)
 
+The scripts can be executed directly from the command line using the following commands:
+* sudo php emf2iso.php
+* sudo php product2iso.php
+ 
 The main scripts loops through all available nodes and sends it to main ETL functions implemented as PHP functions that do the job. The semantic mapping is encoded in the following php classes:
 * [emfJson2isoXml()](https://github.com/klimeto/emf2iso/blob/master/lib/emfjson2isoxml.php) for site information encoded in EMF JSON
 * [productJson2isoXml()](https://github.com/klimeto/emf2iso/blob/master/lib/productjson2isoxml.php#L5) for product information + related information encoded in DEIMS-SDR node JSON
